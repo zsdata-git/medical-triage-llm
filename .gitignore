@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environment
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Raw and unvalidated medical data
+data/raw/*
+data/processed/*
+data/evaluation/*
+
+# Models and checkpoints
+models/*
+checkpoints/
+outputs/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Experiment tracking
+mlruns/
+mlartifacts/
+wandb/
+*.log
+
+# Tests and caches
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.cache/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Keep directory structure
+!.gitkeep
