@@ -23,8 +23,7 @@ venv/
 
 # Raw and unvalidated medical data
 data/raw/*
-data/processed/*
-data/evaluation/*
+
 
 # Models and checkpoints
 models/*
