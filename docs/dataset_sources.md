@@ -115,6 +115,8 @@ constituent pas une validation clinique indépendante.
 
 - Dépôt : https://huggingface.co/datasets/TsinghuaC3I/UltraMedical-Preference
 - Partition utilisée : test
+- Licence déclarée par le dépôt parent : MIT
+- Texte de la licence : https://opensource.org/license/mit
 - Langue : anglais
 - Utilisation : évaluation des préférences médicales
 - Nombre initial de paires : 777
@@ -134,7 +136,13 @@ Ce jeu est exclusivement réservé à l'évaluation du modèle.
 Il ne participe ni à l'entraînement ni à la sélection
 des hyperparamètres.
 
-Les conditions de redistribution restent à confirmer.
+La licence MIT déclarée par le dépôt parent autorise
+la réutilisation, la modification et la redistribution
+des contenus qu'elle couvre, sous réserve de conserver
+les mentions de copyright et le texte de la licence.
+
+Les éventuels droits associés aux sources tierces
+restent à prendre en compte.
 
 ## 6. Jeu d'évaluation du triage médical
 
@@ -144,6 +152,8 @@ Les conditions de redistribution restent à confirmer.
 - Article : https://www.jmir.org/2021/3/e24475/
 - DOI : 10.2196/24475
 - Document source : Multimedia Appendix 1
+- Licence déclarée pour la publication : CC BY 4.0
+- Texte de la licence : https://creativecommons.org/licenses/by/4.0/
 - Langues : anglais et français
 - Utilisation : évaluation du triage médical
 
@@ -176,8 +186,24 @@ n'ont pas fait l'objet d'une validation clinique indépendante.
 
 Ce corpus est exclusivement réservé à l'évaluation.
 
-Les droits de redistribution du document complémentaire
-et de ses traductions restent à confirmer.
+La publication scientifique est distribuée sous licence
+Creative Commons Attribution 4.0 (CC BY 4.0).
+
+Cette licence autorise la réutilisation, la redistribution
+et l'adaptation des contenus qu'elle couvre, sous réserve
+de respecter les obligations d'attribution.
+
+Les auteurs, la publication originale, le DOI, la licence
+et les transformations réalisées sont documentés.
+
+Les transformations apportées dans le cadre du projet sont :
+- l'extraction des vignettes cliniques ;
+- la traduction française ;
+- l'adaptation des catégories de triage ;
+- la structuration des données au format JSONL.
+
+L'application de cette licence aux contenus tiers et au
+document complémentaire reste à confirmer.
 
 ## 7. Conditions de réutilisation
 
