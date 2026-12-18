@@ -55,3 +55,15 @@ Thumbs.db
 
 # Keep directory structure
 !.gitkeep
+
+# Fichiers locaux de contrôle des données personnelles
+data/audit_local/
+
+# Copies de sauvegarde des notebooks
+notebooks/*_copy*.ipynb
+notebooks/*_copie*.ipynb
+notebooks/*_co*.ipynb
+*.bak
+
+# Fichiers temporaires
+*.tmp
