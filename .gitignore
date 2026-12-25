@@ -66,3 +66,11 @@ notebooks/*_co*.ipynb
 
 # Fichiers temporaires
 *.tmp
+
+# Bases locales de suivi des expérimentations
+mlflow.db
+mlflow.db-shm
+mlflow.db-wal
+
+# Archives locales de sauvegarde
+*.zip

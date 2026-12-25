@@ -1,0 +1,15 @@
+{
+    "model": "Qwen/Qwen3-1.7B-Base",
+    "stage": "baseline",
+    "dataset_git_commit": "a8c4ed7f61bd53becdafa8fe6da895db253d666f",
+    "triage": {
+        "accuracy": 0.37777777777777777,
+        "f1_macro": 0.2653061224489796,
+        "invalid_rate": 0.03333333333333333
+    },
+    "preferences": {
+        "preference_accuracy": 0.31201044386422977,
+        "mean_margin": -0.09317605533970243,
+        "median_margin": -0.08443090319633484
+    }
+}

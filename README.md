@@ -160,11 +160,85 @@ des vérifications nécessaires à leur redistribution.
   nécessitant une validation professionnelle.
 - Limites inhérentes à l'anonymisation automatique.
 
+## Étape 2 — Fine-tuning supervisé et alignement par préférences
+
+### Fine-tuning supervisé (SFT)
+
+Le modèle Qwen3-1.7B-Base a été adapté au corpus médical
+bilingue à l'aide de la méthode LoRA, dans un environnement
+GPU Kaggle.
+
+#### Méthodologie
+
+- Évaluation initiale du modèle de référence.
+- Préparation des séquences instruction-réponse.
+- Masquage des tokens des instructions dans le calcul de la loss.
+- Configuration des adaptateurs LoRA.
+- Réalisation d'un entraînement pilote.
+- Entraînement supervisé et sélection du meilleur checkpoint.
+- Suivi des métriques expérimentales avec MLflow.
+- Évaluation comparative avant et après SFT.
+- Sauvegarde des adaptateurs et des résultats expérimentaux.
+
+#### Configuration LoRA
+
+| Paramètre | Valeur |
+|---|---|
+| Modèle de base | Qwen3-1.7B-Base |
+| Rang LoRA | 16 |
+| Alpha LoRA | 32 |
+| Dropout LoRA | 0.05 |
+| Longueur maximale | 2048 tokens |
+
+#### Évaluation
+
+Les performances du modèle sont étudiées à partir de
+trois axes complémentaires :
+
+- Performance sur le jeu de test SFT.
+- Alignement sur les préférences médicales avec Medical RewardBench.
+- Performance sur les situations cliniques de triage bilingues.
+
+Le fine-tuning supervisé améliore les performances sur
+le corpus médical de test, mais ne permet pas d'atteindre
+des performances satisfaisantes sur l'ensemble des
+objectifs métier.
+
+#### Audit méthodologique
+
+- Vérification du masquage des labels sur un exemple.
+- Absence de questions identiques après normalisation
+  entre les cinq corpus contrôlés.
+- Analyse des longueurs des séquences.
+
+Ces contrôles ne permettent pas de garantir une absence
+absolue de contamination sémantique ni une validation
+clinique du modèle.
+
+#### Documentation et résultats
+
+- [Notebook SFT](notebooks/02_sft_training.ipynb)
+- [Résultats du modèle de référence](reports/baseline/)
+- [Résultats du fine-tuning supervisé](reports/sft/)
+
+Les poids des adaptateurs LoRA sont conservés localement
+et sauvegardés dans un espace Kaggle privé.
+
+### Alignement par préférences (DPO)
+
+À venir.
+
 ## Feuille de route
 
 - [x] Initialisation de l'environnement de travail local
-- [ ] Étape 1 — Collecte et structuration des données
+- [x] Étape 1 — Collecte et structuration des données
 - [ ] Étape 2 — Fine-tuning supervisé et alignement par préférences
+  - [x] Évaluation du modèle de référence
+  - [x] Fine-tuning supervisé (SFT) avec LoRA
+  - [x] Évaluation comparative après SFT
+  - [x] Audit méthodologique du SFT
+  - [ ] Alignement par préférences (DPO)
+  - [ ] Évaluation comparative après DPO
 - [ ] Étape 3 — Déploiement et validation du POC
 - [ ] Finalisation des livrables et préparation de la soutenance
 
