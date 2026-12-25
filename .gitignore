@@ -74,3 +74,7 @@ mlflow.db-wal
 
 # Archives locales de sauvegarde
 *.zip
+
+
+# Réponses brutes générées lors des évaluations
+reports/**/triage_predictions.csv

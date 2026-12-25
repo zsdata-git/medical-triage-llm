@@ -3,9 +3,12 @@
     "stage": "baseline",
     "dataset_git_commit": "a8c4ed7f61bd53becdafa8fe6da895db253d666f",
     "triage": {
-        "accuracy": 0.37777777777777777,
-        "f1_macro": 0.2653061224489796,
-        "invalid_rate": 0.03333333333333333
+        "accuracy": 0.3888888888888889,
+        "f1_macro": 0.2742019884877028,
+        "critical_recall": 0.9666666666666667,
+        "format_compliance": 0.9666666666666667,
+        "valid_response_rate": 1.0,
+        "invalid_rate": 0.0
     },
     "preferences": {
         "preference_accuracy": 0.31201044386422977,

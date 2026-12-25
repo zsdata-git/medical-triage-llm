@@ -1,0 +1,28 @@
+{
+    "model": "Qwen/Qwen3-1.7B-Base",
+    "model_revision": "ea980cb0a6c2ae4b936e82123acc929f1cec04c1",
+    "dataset_git_commit": "a8c4ed7f61bd53becdafa8fe6da895db253d666f",
+    "stage": "SFT",
+    "best_checkpoint": "/kaggle/working/models/sft_checkpoints/checkpoint-600",
+    "best_validation_loss": 0.3510439097881317,
+    "test_metrics": {
+        "test_loss": 0.3447612226009369,
+        "eval_num_tokens": 5056989.0,
+        "test_perplexity": 1.411652808635987,
+        "test_mean_token_accuracy": 0.906400943622858,
+        "test_entropy": 0.3147035431036506
+    },
+    "triage_metrics": {
+        "accuracy": 0.37777777777777777,
+        "f1_macro": 0.25163398692810457,
+        "critical_recall": 1.0,
+        "format_compliance": 0.1,
+        "valid_response_rate": 1.0,
+        "invalid_rate": 0.0
+    },
+    "preference_metrics": {
+        "preference_accuracy": 0.30548302872062666,
+        "mean_margin": -0.09249228892687407,
+        "median_margin": -0.0910172164440155
+    }
+}

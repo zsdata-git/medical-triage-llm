@@ -1,0 +1,6 @@
+Métrique,Objectif (%),Résultat SFT (%),Objectif atteint
+triage_accuracy,80.0,37.77777777777778,False
+triage_f1_macro,75.0,25.163398692810457,False
+critical_recall,95.0,100.0,True
+preference_accuracy,80.0,30.548302872062667,False
+valid_response_rate,95.0,100.0,True
